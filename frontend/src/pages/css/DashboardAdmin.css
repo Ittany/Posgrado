@@ -1,0 +1,141 @@
+/* Fondo general y tipografía */
+body {
+  background-color: #f4f6f8 !important;
+  color: #1c1c1c !important;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+}
+
+/* Títulos */
+h1 {
+  font-size: 2.5rem !important;
+  color: #0d1b2a !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+  margin-top: 20px !important;
+}
+p {
+  font-size: 1.8rem !important;
+  color: #810000 !important;
+  font-weight: 700 !important;
+  text-align: center !important;
+  margin-top: 10px !important;
+}
+
+h2 {
+  font-size: 1.5rem !important;
+  color: #1c1c1c !important;
+  text-align: center !important;
+  margin-bottom: 30px !important;
+}
+
+/* Tablas */
+.table {
+  background-color: white !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08) !important;
+}
+
+.table th {
+  background-color: #0e58a8 !important;
+  color: white !important;
+  text-align: center !important;
+  font-weight: 600 !important;
+}
+
+.table td {
+  vertical-align: middle !important;
+  text-align: center !important;
+  color: #2d2d2d !important;
+}
+
+/* Botones */
+.btn {
+  border-radius: 8px !important;
+  font-weight: 500 !important;
+  padding: 6px 14px !important;
+  font-size: 14px !important;
+}
+
+/* Botón Crear */
+.btn-crear {
+  background-color: #0e58a8 !important;
+  color: white !important;
+  border: none !important;
+}
+
+.btn-crear:hover {
+  background-color: #064f91 !important;
+  color: white !important;
+}
+
+/* Botón Editar */
+.btn-editar {
+  background-color: #b02a2a !important;
+  color: white !important;
+  border: none !important;
+}
+
+.btn-editar:hover {
+  background-color: #8b1d1d !important;
+  color: white !important;
+}
+
+/* Estados */
+.estado-activo {
+  color: #0e58a8 !important;
+  font-weight: 600 !important;
+}
+
+.estado-inactivo {
+  color: #b02a2a !important;
+  font-weight: 600 !important;
+}
+
+/* Iconos */
+.icono-accion {
+  color: #0e58a8 !important;
+  cursor: pointer !important;
+}
+
+.icono-accion:hover {
+  color: #b02a2a !important;
+}
+
+/* Modal */
+.modal-content {
+  border-radius: 10px !important;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2) !important;
+}
+
+.modal-header {
+  background-color: #0e58a8 !important;
+  color: white !important;
+  border-bottom: none !important;
+}
+
+.modal-title {
+  font-weight: bold !important;
+}
+
+.modal-footer {
+  border-top: none !important;
+}
+
+/* Inputs */
+.modal-body input,
+.modal-body select {
+  border: 1px solid #ccc !important;
+  border-radius: 6px !important;
+  padding: 6px 10px !important;
+  width: 100% !important;
+}
+
+.modal-body label {
+  font-weight: 600 !important;
+}
+
+/* Espaciado */
+.mb-3 {
+  margin-bottom: 1rem !important;
+}

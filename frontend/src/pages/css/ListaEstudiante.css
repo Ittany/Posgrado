@@ -1,0 +1,118 @@
+.tabla-box {
+  padding: 2rem;
+  background-color: #ffffff !important;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+  overflow-x: auto;
+}
+
+h3 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  color: #2c3e50 !important;
+  font-weight: 600;
+  border-bottom: 2px solid #003064 !important;
+  padding-bottom: 0.5rem;
+}
+
+.busqueda-input {
+  margin-bottom: 1rem;
+  padding: 0.6rem 1rem;
+  width: 300px;
+  font-size: 1rem;
+  border: 1px solid #ccc !important;
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+}
+
+.busqueda-input:focus {
+  border-color: #007bff !important;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3) !important;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background-color: #fff !important;
+  border-radius: 12px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e6e6e6 !important;
+}
+
+th {
+  background-color: #09396d !important;
+  color: white !important;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+td {
+  color: #333 !important;
+  font-size: 0.95rem;
+  vertical-align: middle;
+}
+
+tr:hover {
+  background-color: #f5faff !important;
+  transition: background 0.2s ease-in-out;
+}
+
+:root {
+  --color-activo: #28a745;
+  --color-inactivo: #dc3545;
+  --color-editar: #17a2b8;
+  --color-eliminar: #e74c3c;
+  --color-cancelar: #6c757d;
+}
+
+.icon-btn.edit { color: var(--color-editar) !important; }
+.icon-btn.delete { color: var(--color-eliminar) !important; }
+.icon-btn.save { color: var(--color-activo) !important; }
+.icon-btn.cancel { color: var(--color-cancelar) !important; }
+button.estado-activo { background-color: var(--color-activo) !important; color: white !important; }
+button.estado-inactivo { background-color: var(--color-inactivo) !important; color: white !important; }
+
+button.estado-activo,
+button.estado-inactivo {
+  border: none !important;       /* ❌ quita línea negra */
+  border-radius: 8px !important; /* ✅ redondea esquinas */
+  padding: 0.4rem 0.8rem !important; /* opcional: mejora apariencia */
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+input,
+select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ced4da !important;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background-color: #f9f9f9 !important;
+  color: #212529 !important;
+  transition: all 0.2s ease-in-out;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+}
+
+input:focus,
+select:focus {
+  background-color: #fff !important;
+  border-color: #007bff !important;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3) !important;
+}
+.icon-btn {
+  padding: 0.4rem;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}

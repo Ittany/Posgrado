@@ -1,0 +1,231 @@
+/* General */
+.dashboard-estudiante {
+  background-color: #f8f9fa !important;
+  min-height: 100vh !important;
+  padding-bottom: 4rem !important;
+}
+
+.titulo-bienvenida {
+  font-size: 2rem !important;
+  color: #002b5c !important;
+  font-weight: 700 !important;
+}
+
+.descripcion-bienvenida {
+  font-size: 1.1rem !important;
+  color: #495057 !important;
+  margin-bottom: 2rem !important;
+}
+
+/* Plan de estudios */
+#contenido-plan-estudios h5 {
+  color: #980531 !important;
+  font-weight: bold !important;
+}
+
+#contenido-plan-estudios h6 {
+  color: #343a40 !important;
+  margin-bottom: 0.5rem !important;
+}
+
+#contenido-plan-estudios table {
+  font-size: 0.9rem !important;
+}
+
+#contenido-plan-estudios th {
+  background-color: #2a70b5 !important;
+  text-align: center !important;
+  color: #fff !important;
+}
+
+#contenido-plan-estudios td {
+  text-align: center !important;
+  vertical-align: middle !important;
+}
+
+/* Cards informativas */
+.info-card {
+  background-color: #ffffff !important;
+  border-left: 6px solid #4370e2 !important;
+  border-radius: 16px !important;
+  padding: 1.5rem !important;
+  box-shadow: 0 4px 12px rgba(19, 67, 143, 0.05) !important;
+  transition: all 0.3s ease-in-out !important;
+}
+
+.info-card:hover {
+  box-shadow: 0 6px 20px rgba(71, 205, 238, 0.1) !important;
+}
+
+.info-card h5 {
+  font-weight: 700 !important;
+  color: #4370e2 !important;
+  font-size: 1.25rem !important;
+  margin-bottom: 1rem !important;
+}
+
+.info-card p,
+.info-card ul {
+  color: #343a40 !important;
+  font-size: 1rem !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.info-card ul {
+  padding-left: 1.2rem !important;
+}
+
+/* Atención cards */
+/* Atención cards - celeste claro y moderno */
+.atencion-card {
+  background: linear-gradient(180deg, #99bdff, #65baff) !important;
+  border-radius: 20px !important;
+  padding: 2rem 1rem !important;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1) !important;
+  transition: transform 0.2s ease-in-out !important;
+  text-align: center !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.atencion-card:hover {
+  transform: translateY(-4px) !important;
+}
+
+.atencion-card i {
+  font-size: 3rem !important;
+  color: #1d1d1d !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.atencion-card h5 {
+  color: #191919 !important;
+  font-size: 1.3rem !important;
+  font-weight: 700 !important;
+}
+
+.atencion-card p {
+  color: #171717 !important;
+  margin: 0 !important;
+  font-size: 1rem !important;
+}
+
+/* Modal Perfil */
+.modal-body p {
+  text-align: left !important;
+  margin-bottom: 0.5rem !important;
+  font-size: 1rem !important;
+  color: #212529 !important;
+  font-weight: 500 !important;
+  margin-left: 3rem;
+}
+
+.modal-body p strong {
+  color: #002b5c !important;
+}
+
+/* Botones generales */
+.btn-primary,
+.btn-secondary,
+.btn-success {
+  margin-top: 0.5rem;
+  margin-bottom: 3rem;
+  padding: 10px 20px !important;
+  font-size: 1.05rem !important;
+  border-radius: 8px !important;
+  transition: all 0.2s ease-in-out !important;
+  font-weight: 600 !important;
+}
+
+/* Botones con colores personalizados */
+.btn-primary {
+  background-color: #d5d5d5 !important;
+  border-color: #8e8e8e !important;
+  color: #1a1a1a !important;
+}
+
+.btn-primary:hover {
+  background-color: #4d76c8 !important;
+  border-color: #1349b4 !important;
+  color: #ffffff !important;
+}
+
+.btn-secondary {
+  background-color: #d5d5d5 !important;
+  border-color: #8e8e8e !important;
+  color: #1a1a1a !important;
+}
+
+.btn-secondary:hover {
+  background-color: #4d76c8 !important;
+  border-color: #1349b4 !important;
+  color: #ffffff !important;
+}
+
+/* Botón Guardar (verde) en modal perfil */
+.btn-guardar {
+  background-color: #28a745 !important;
+  border-color: #218838 !important;
+  color: white !important;
+}
+
+.btn-guardar:hover {
+  background-color: #218838 !important;
+  border-color: #1e7e34 !important;
+}
+
+/* Botón Cancelar (plomo) en modal perfil */
+.btn-cancelar {
+  background-color: #6c757d !important;
+  border-color: #5a6268 !important;
+  color: white !important;
+}
+
+.btn-cancelar:hover {
+  background-color: #bd433d !important;
+  border-color: #bd170e !important;
+}
+
+/* Botón Descargar PDF */
+.btn-descargar {
+  background-color: #28a745 !important;
+  border-color: #218838 !important;
+  color: white !important;
+}
+
+.btn-descargar:hover {
+  background-color: #218838 !important;
+  border-color: #1e7e34 !important;
+}
+
+/* Botón Cerrar Plan */
+.btn-cerrar-plan {
+  background-color: #6c757d !important;
+  border-color: #5a6268 !important;
+  color: white !important;
+}
+
+.btn-cerrar-plan:hover {
+  background-color: #5a6268 !important;
+  border-color: #545b62 !important;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .dashboard-estudiante .titulo-bienvenida {
+    font-size: 1.5rem !important;
+  }
+
+  .dashboard-estudiante .descripcion-bienvenida {
+    font-size: 1rem !important;
+  }
+
+  .info-card {
+    padding: 1rem !important;
+  }
+
+  .atencion-card {
+    padding: 1.5rem 1rem !important;
+  }
+}

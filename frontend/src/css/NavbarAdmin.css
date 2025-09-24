@@ -1,0 +1,66 @@
+/* frontend/src/components/NavbarAdmin.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+.navbar-admin {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #003366;
+  color: white;
+  padding: 10px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-logo img {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.navbar-links {
+    margin-top: 1rem;
+
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.navbar-links li {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-links a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent; /* Añadido para la línea */
+}
+
+.navbar-links a:hover {
+  background-color: transparent; /* Quitar fondo */
+  color: #ffffff;
+  text-decoration: none;
+  border-bottom: 3px solid #ffffff; /* Línea visible al hacer hover */
+}
+
+.btn-logout {
+  background-color: #e44343;
+  border: none;
+  padding: 6px 12px;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btn-logout:hover {
+  background-color: #a80000;
+}

@@ -1,0 +1,100 @@
+
+
+:root {
+  --color-primario: #1a44b2;
+  --color-secundario: #032653;
+  --color-texto: #222;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+.login-bg {
+  background-image: url('/images/fondo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.login-card {
+  background-color: rgba(255, 255, 255, 0.97);
+  padding: 40px 40px;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.logo-img {
+  width: 170px;
+  margin-bottom: 1px;
+}
+
+.login-title {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #1a44b2;
+
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+  width: 93%;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.form-control {
+  width: 100%;
+  height: 45px;
+  padding: 0 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.input-password {
+  position: relative;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 22px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.btn-login {
+  width: 100%;
+  background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+  color: #fff;
+  font-weight: bold;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: background 0.3s ease;
+  margin-top: 1rem;
+}
+
+.btn-login:hover {
+  background: linear-gradient(135deg, var(--color-secundario), var(--color-primario));
+  cursor: pointer;
+}

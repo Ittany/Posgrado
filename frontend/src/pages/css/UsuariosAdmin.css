@@ -1,0 +1,84 @@
+.usuarios-admin-tabs {
+  padding: 2rem;
+  background-color: #f8fafc;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.tab-bar {
+  display: flex;
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+    flex-wrap: wrap; 
+
+}
+
+.tab-bar button {
+  position: relative;
+  padding: 0.75rem 1.6rem;
+  background: #ffffff;
+  color: #111827;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  letter-spacing: 0.03em;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+    white-space: nowrap; /* evita que el texto se divida en varias líneas */
+  flex-shrink: 0; /* evita que los botones se reduzcan demasiado */
+}
+
+.tab-bar button::after {
+  content: '';
+  position: absolute;
+  bottom: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0%;
+  height: 2px;
+  background-color: #1e40af; /* azul profundo y sobrio */
+  border-radius: 1px;
+  transition: width 0.3s ease;
+  opacity: 0.8;
+}
+
+.tab-bar button:hover::after {
+  width: 60%;
+}
+
+.tab-bar button:hover {
+  color: #000000;
+  transform: translateY(-1px);
+}
+
+.tab-bar button span {
+  position: relative;
+  z-index: 1;
+}
+
+.tab-bar button.active {
+  background: linear-gradient(to right, #004080, #1e40af);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.tab-bar button.active::before {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .tab-bar {
+    gap: 0.8rem;
+  }
+
+  .tab-bar button {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+    flex-grow: 1; 
+    white-space: normal; 
+  }
+}
+
